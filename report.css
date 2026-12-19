@@ -106,3 +106,19 @@ footer p{margin-top:5px;font-size:13px}
 @media(max-width:375px){.outcome h3{white-space:normal}.period{display:none}.options span{font-size:12px}.brand{font-size:15px}.forecast,form{padding-inline:12px}.outcome{padding-right:6%}.outcome.second{padding-left:6%}.big{font-size:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.mast,.download,.repo,#back,.hero-art{display:none}.hero,.section{display:block}.section{padding:20px 0}.entries{margin-top:20px}details::details-content{display:block;content-visibility:visible}.panelbody{display:block}.options input:not(:checked)+span{display:none}form{margin-top:12px}.intro p{max-width:none}.wrap{width:100%}details,table,.outcome{break-inside:avoid}*{print-color-adjust:exact}}
+#assessment{padding-top:60px;border-bottom:1px solid #aab4af}
+.byline{font-weight:700;font-size:14px;letter-spacing:.005em;color:var(--accent);margin-bottom:12px}
+.byline span{margin:0 5px;color:#9f7a6f}
+.essay .lead{font-family:var(--serif);font-weight:700;letter-spacing:-.055em;font-size:clamp(21px,2.05vw,27px);line-height:1.62;color:var(--ink);text-wrap:pretty;margin-bottom:24px}
+.essay a{color:#145956;text-decoration-color:#7fa5a0;text-decoration-thickness:1px}
+.essay a:hover{color:var(--accent)}
+.essay table{border-top:2px solid var(--ink);margin:0 0 10px}
+.essay tr>:last-child{background:#efe9dc}
+.essay td strong{font-size:18px;color:#8c351e}
+.essay tr>:not(:first-child){white-space:nowrap}
+.essay #judgment-note{font-size:13px;color:var(--sub);line-height:1.75}
+.essay p:last-child{margin:0}
+@media(max-width:900px) and (min-width:666px){.mast nav{gap:15px}.mast .wrap{gap:18px}.panelhead{padding-inline:22px}}
+@media(max-width:740px) and (min-width:666px){.mast nav{gap:12px}.mast .wrap{gap:12px}.brand{font-size:16px;gap:6px}.mast nav a{font-size:12px}.download{padding-inline:10px}}
+@media(max-width:665px){#assessment{padding:38px 0}.essay .lead{font-size:21px}.essay td strong{font-size:16px}.essay td,.essay th{padding:10px 7px}.byline{margin-bottom:6px}.mast nav{justify-content:space-between;gap:8px;max-width:385px}.mast nav a{white-space:nowrap}.essay h3{font-size:19px}.essay table{font-size:14px}}
+@media(max-width:365px){.essay td,.essay th{padding-inline:5px}.essay table,.mast nav a{font-size:13px}.essay td strong{font-size:15px}}
